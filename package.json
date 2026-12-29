@@ -1,0 +1,7 @@
+{
+  "name": "ily",
+  "private": true,
+  "scripts": {
+    "dev": "bun run serve.js"
+  }
+}
